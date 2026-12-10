@@ -1,0 +1,111 @@
+source_id,source_study,target_id,target_study,link_type,coding_identity,basis
+Evers_et_Benson_2019a,Evers & Benson 2019,Gentry_etal_2019a,Gentry et al. 2019,stated,0.826,"stated in (Gentry et al. 2019); shared codings, identity 0.826"
+Evers_etal_2019a,Evers et al. 2019,Castillo-Visa_etal_2022,Castillo-Visa et al. 2022,stated,,stated in: Castillo-Visa et al. 2022
+Joyce_etal_2021a,Joyce et al. 2021,Menon_etal_2024,Menon et al. 2024,stated,,stated in: Menon et al. 2024
+Evers_et_Benson_2019a,Evers & Benson 2019,Joyce_etal_2021a,Joyce et al. 2021,stated,,stated in: Menon et al. 2024 (matrix chain)
+Hirayama_1998a,Hirayama 1998,Bardet_etal_2013a,Bardet et al. 2013,stated,,stated in: Bardet et al. 2013
+Bardet_etal_2013a,Bardet et al. 2013,Scavezzoni_Fischer_2018,Scavezzoni & Fischer 2018,stated,,stated in: Scavezzoni & Fischer 2018 (matrix b)
+Cadena_et_Parham_2015a,Cadena & Parham 2015,Scavezzoni_Fischer_2018,Scavezzoni & Fischer 2018,stated,,stated in: Scavezzoni & Fischer 2018 (matrix a)
+Parham_et_Pyenson_2010a,Parham & Pyenson 2010,Weems_Brown_2017,Weems & Brown 2017,stated,,stated in: Weems & Brown 2017
+Brinkman_etal_2009a,Brinkman et al. 2009,Parham_et_Pyenson_2010a,Parham & Pyenson 2010,stated,,stated in: Parham & Pyenson 2010
+Joyce_2007a,Joyce 2007,Mateus_etal_2009,Mateus et al. 2009,stated,,stated in: Mateus et al. 2009
+Evers_et_Benson_2019a,Evers & Benson 2019,Evers_etal_2019a,Evers et al. 2019,stated,,"stated in: Evers, Barrett & Benson 2019"
+Anquetin_etal_2015a,Anquetin et al. 2015,Evers_et_Benson_2019a,Evers & Benson 2019,stated,,stated in: Evers & Benson 2019
+Zhou_Rabi_2015,Zhou & Rabi 2015,Evers_et_Benson_2019a,Evers & Benson 2019,stated,,stated in: Evers & Benson 2019
+Cadena_2015a,Cadena 2015,Evers_et_Benson_2019a,Evers & Benson 2019,stated,,stated in: Evers & Benson 2019
+Zhou_etal_2014,Zhou et al. 2014,Cadena_et_Parham_2015a,Cadena & Parham 2015,stated,,stated in: Cadena & Parham 2015 (global matrices)
+Sterli_delaFuente_2013,Sterli & de la Fuente 2013,Cadena_et_Parham_2015a,Cadena & Parham 2015,stated,,stated in: Cadena & Parham 2015 (global matrices)
+Rabi_etal_2013a,Rabi et al. 2013,Cadena_et_Parham_2015a,Cadena & Parham 2015,stated,,stated in: Cadena & Parham 2015 (global matrices)
+Anquetin_2012a,Anquetin 2012,Cadena_et_Parham_2015a,Cadena & Parham 2015,stated,,stated in: Cadena & Parham 2015 (global matrices)
+Joyce_etal_2011a,Joyce et al. 2011,Cadena_et_Parham_2015a,Cadena & Parham 2015,stated,,stated in: Cadena & Parham 2015 (global matrices)
+Sterli_2008a,Sterli 2008,Cadena_et_Parham_2015a,Cadena & Parham 2015,stated,,stated in: Cadena & Parham 2015 (global matrices)
+Joyce_2007a,Joyce 2007,Cadena_et_Parham_2015a,Cadena & Parham 2015,stated,,stated in: Cadena & Parham 2015 (global matrices)
+Broin_etal_2014a,Broin et al. 2014,Cadena_et_Parham_2015a,Cadena & Parham 2015,stated,,stated in: Cadena & Parham 2015 (marine-turtle matrices)
+Bardet_etal_2013a,Bardet et al. 2013,Cadena_et_Parham_2015a,Cadena & Parham 2015,stated,,stated in: Cadena & Parham 2015 (marine-turtle matrices)
+Parham_et_Pyenson_2010a,Parham & Pyenson 2010,Cadena_et_Parham_2015a,Cadena & Parham 2015,stated,,stated in: Cadena & Parham 2015 (marine-turtle matrices)
+Kear_et_Lee_2006a,Kear & Lee 2006,Cadena_et_Parham_2015a,Cadena & Parham 2015,stated,,stated in: Cadena & Parham 2015 (marine-turtle matrices)
+Hirayama_1998a,Hirayama 1998,Cadena_et_Parham_2015a,Cadena & Parham 2015,stated,,stated in: Cadena & Parham 2015 (marine-turtle matrices)
+Hirayama_1994,Hirayama 1994,Cadena_et_Parham_2015a,Cadena & Parham 2015,stated,,stated in: Cadena & Parham 2015 (marine-turtle matrices)
+Zhou_Rabi_2015,Zhou & Rabi 2015,Joyce_etal_2016c,Joyce et al. 2016c,stated,,"stated in: Joyce et al. 2016, Additional file 1"
+Sterli_delaFuente_2013,Sterli & de la Fuente 2013,Rabi_etal_2013a,Rabi et al. 2013,stated,,"stated in: Rabi et al. 2013, Methods (ref. 16)"
+Sterli_2008a,Sterli 2008,Sterli_2010a,Sterli 2010,stated,,"stated in: Sterli 2010, Methods"
+Joyce_2007a,Joyce 2007,Sterli_2008a,Sterli 2008,stated,,"stated in: Sterli 2008, Material and methods"
+Lynch_et_Parham_2003a,Lynch & Parham 2003,Brinkman_etal_2009a,Brinkman et al. 2009,stated,0.783,"stated in (Parham & Pyenson 2010); shared codings, identity 0.783"
+Danilov_et_Syromyatnikova_2009a,Danilov & Syromyatnikova 2009,Danilov_etal_2013a,Danilov et al. 2013a,inferred_strong,1,shared codings
+Vlachos_et_Rabi_inpressa,Vlachos & Rabi 2017,Perez-Garcia_etal_inpressc,Perez-Garcia et al. 2020,inferred_strong,0.995,shared codings
+Lyson_et_Joyce_2011a,Lyson & Joyce 2011,Joyce_et_Rollot_2020a,Joyce & Rollot 2020,inferred_strong,1,shared codings
+Lujan_etal_2016a,Lujan et al. 2016,Garcia_etal_2020a,Garcia et al. 2020,inferred_strong,0.995,shared codings
+Maniel_etal_2018a,Maniel et al. 2018,Oriozabala_etal_2020a,Oriozabala et al. 2020,inferred_strong,0.998,shared codings
+Perez-Garcia_et_Codrea_2018a,Perez-Garcia & Codrea 2018,Perez-Garcia_2020a,Perez-Garcia 2020,inferred_strong,0.999,shared codings
+Lyson_etal_2016a,Lyson et al. 2016,Adrian_etal_2019a,Adrian et al. 2019,inferred_strong,1,shared codings
+Danilov_etal_2017a,Danilov et al. 2017,Joyce_et_Rollot_2020a,Joyce & Rollot 2020,inferred_strong,0.986,shared codings
+Lyson_etal_2016a,Lyson et al. 2016,Lyson_etal_2019a,Lyson et al. 2019,inferred_strong,0.991,shared codings
+Cadena_et_Parham_2015a,Cadena & Parham 2015,Gentry_etal_2018a,Gentry et al. 2018,inferred_strong,1,shared codings
+Cadena_et_Parham_2015a,Cadena & Parham 2015,Myers_etal_2018a,Myers et al. 2018,inferred_strong,0.999,shared codings; stated in (Myers et al. 2018)
+Sterli_etal_inpressa,Sterli et al. 2015a,Perez-Garcia_et_Codrea_2018a,Perez-Garcia & Codrea 2018,inferred_strong,0.996,shared codings
+Joyce_etal_2016c,Joyce et al. 2016c,Perez-Garcia_et_Codrea_2018a,Perez-Garcia & Codrea 2018,inferred_strong,1,shared codings
+Danilov_etal_2014a,Danilov et al. 2014,Brinkman_etal_2017a,Brinkman et al. 2017,inferred_strong,0.996,shared codings
+Cadena_etal_2012b,Cadena et al. 2012b,Perez-Garcia_2017a,Perez-Garcia 2017,inferred_strong,0.994,shared codings
+Garbin_etal_inpressa,Garbin et al. 2018,Garbin_etal_2019a,Garbin et al. 2019,inferred_strong,1,shared codings
+Knauss_etal_2011a,Knauss et al. 2011,Brinkman_etal_2016a,Brinkman et al. 2016,inferred_strong,1,shared codings
+Cadena_etal_2012b,Cadena et al. 2012b,Joyce_etal_2016a,Joyce et al. 2016a,inferred_strong,0.865,shared codings
+Danilov_etal_2014a,Danilov et al. 2014,Joyce_etal_2016b,Joyce et al. 2016b,inferred_strong,0.944,shared codings
+Lyson_et_Joyce_2011a,Lyson & Joyce 2011,Szczygielski_et_Sulej_2016a,Szczygielski & Sulej 2016,inferred_strong,0.987,shared codings
+Sukhanov_etal_2008a,Sukhanov et al. 2008,Brinkman_etal_2015a,Brinkman et al. 2015,inferred_strong,0.967,shared codings
+Cadena_et_Parham_2015a,Cadena & Parham 2015,Cadena_2015a,Cadena 2015,inferred_strong,0.999,shared codings
+Lyson_et_Joyce_2009a,Lyson & Joyce 2009a,Lively_2015a,Lively 2015,inferred_strong,0.928,shared codings
+Li_etal_2008a,Li et al. 2008,Schoch_et_Sues_2015a,Schoch & Sues 2015,inferred_strong,0.994,shared codings
+Sterli_etal_inpressa,Sterli et al. 2015a,Sterli_etal_2015a,Sterli et al. 2015b,inferred_strong,0.996,shared codings
+Joyce_et_Lyson_2011a,Joyce & Lyson 2011,Danilov_etal_2014a,Danilov et al. 2014,inferred_strong,1,shared codings
+Vitek_2012a,Vitek 2012,Danilov_etal_2014a,Danilov et al. 2014,inferred_strong,1,shared codings
+Rabi_etal_2013a,Rabi et al. 2013,Rabi_etal_2014a,Rabi et al. 2014,inferred_strong,1,shared codings
+Gaffney_etal_2009a,Gaffney et al. 2009,Romano_etal_2014a,Romano et al. 2014,inferred_strong,0.999,shared codings
+Kear_et_Lee_2006a,Kear & Lee 2006,Bardet_etal_2013a,Bardet et al. 2013,inferred_strong,0.941,shared codings; stated in (Bardet et al. 2013)
+Gaffney_etal_1998a,Gaffney et al. 1998,Brinkman_etal_2013a,Brinkman et al. 2013,inferred_strong,0.997,shared codings
+Lyson_etal_2016a,Lyson et al. 2016,Smith_etal_2017a,Smith et al. 2017,inferred_strong,0.997,shared codings
+Joyce_et_Lyson_2010b,Joyce & Lyson 2010b,Joyce_et_Lyson_2011a,Joyce & Lyson 2011,inferred_strong,1,shared codings
+Lyson_et_Joyce_2009a,Lyson & Joyce 2009a,Lyson_et_Joyce_2010a,Lyson & Joyce 2010,inferred_strong,0.988,shared codings
+Joyce_etal_2009a,Joyce et al. 2009,Joyce_et_Lyson_2010b,Joyce & Lyson 2010b,inferred_strong,0.999,shared codings
+Sterli_2010a,Sterli 2010,Sterli_et_De_La_Fuente_2011a,Sterli & de la Fuente 2011,inferred_strong,1,shared codings
+Anquetin_etal_2009a,Anquetin et al. 2009,Slater_etal_2011a,Slater et al. 2011,inferred_strong,1,shared codings
+Lyson_et_Joyce_2011a,Lyson & Joyce 2011,Lyson_etal_2011a,Lyson et al. 2011,inferred_strong,1,shared codings
+Joyce_2007a,Joyce 2007,Lyson_et_Joyce_2011a,Lyson & Joyce 2011,inferred_strong,1,shared codings
+Gaffney_etal_2007a,Gaffney et al. 2007,Lyson_et_Joyce_2011a,Lyson & Joyce 2011,inferred_strong,1,shared codings
+Gaffney_etal_2006a,Gaffney et al. 2006,Sereno_et_ElShafie_2013a,Sereno & ElShafie 2013,inferred_strong,1,shared codings
+Joyce_et_Norell_2005a,Joyce & Norell 2005,Sukhanov_etal_2008a,Sukhanov et al. 2008,inferred_strong,0.993,shared codings
+Gaffney_1996a,Gaffney 1996,Gaffney_etal_1998a,Gaffney et al. 1998,inferred_strong,1,shared codings
+Hirayama_1998a,Hirayama 1998,Kear_et_Lee_2006a,Kear & Lee 2006,inferred_strong,0.937,shared codings; stated in (Kear & Lee 2006)
+Lyson_et_Joyce_2009a,Lyson & Joyce 2009a,Lyson_et_Joyce_2009b,Lyson & Joyce 2009b,inferred_strong,0.976,shared codings
+Joyce_2007a,Joyce 2007,Li_etal_2008a,Li et al. 2008,inferred_strong,0.994,shared codings
+Gaffney_etal_2006a,Gaffney et al. 2006,Gaffney_etal_2009a,Gaffney et al. 2009,inferred_strong,1,shared codings
+Joyce_2007a,Joyce 2007,Anquetin_etal_2009a,Anquetin et al. 2009,inferred_strong,1,shared codings
+Joyce_et_Bell_2004a,Joyce & Bell 2004,Joyce_etal_2013a,Joyce et al. 2013,inferred_strong,1,shared codings
+Vitek_2011a,Vitek 2011,Vitek_2012a,Vitek 2012,inferred_strong,0.982,shared codings
+Sterli_et_De_La_Fuente_2011a,Sterli & de la Fuente 2011,Perez-Garcia_et_Murelaga_2012a,Perez-Garcia & Murelaga 2012,inferred_strong,0.999,shared codings
+Gaffney_etal_2006a,Gaffney et al. 2006,Cadena_etal_2012b,Cadena et al. 2012b,inferred_strong,1,shared codings
+Danilov_etal_2013a,Danilov et al. 2013a,Danilov_etal_2013b,Danilov et al. 2013b,inferred_strong,1,shared codings
+Lyson_et_Joyce_2009a,Lyson & Joyce 2009a,Larson_etal_2013a,Larson et al. 2013,inferred_strong,0.925,shared codings
+Lyson_et_Joyce_2009b,Lyson & Joyce 2009b,Lyson_et_Joyce_2011a,Lyson & Joyce 2011,weak_or_probable,0.816,shared codings
+Lyson_etal_2011a,Lyson et al. 2011,Joyce_et_Rollot_2020a,Joyce & Rollot 2020,weak_or_probable,0.789,shared codings
+Perea_etal_2014a,Perea et al. 2014,Sterli_etal_inpressa,Sterli et al. 2015a,weak_or_probable,0.824,shared codings
+Bourque_2012a,Bourque 2012a,Bourque_2012b,Bourque 2012b,weak_or_probable,0.72,shared codings
+Lyson_et_Joyce_2011a,Lyson & Joyce 2011,Cadena_etal_2013b,Cadena et al. 2013,weak_or_probable,0.799,shared codings
+Rabi_etal_2014a,Rabi et al. 2014,Perea_etal_2014a,Perea et al. 2014,weak_or_probable,0.723,shared codings
+Perea_etal_2014a,Perea et al. 2014,Lopez-Conde_etal_2017a,Lopez-Conde et al. 2017,weak_or_probable,0.819,shared codings
+Bourque_2012a,Bourque 2012a,Bourque_et_Schubert_2015a,Bourque & Schubert 2015,weak_or_probable,0.711,shared codings
+Cadena_2015a,Cadena 2015,Gentry_2018a,Gentry 2018,weak_or_probable,0.748,shared codings
+Cadena_et_Parham_2015a,Cadena & Parham 2015,Raselli_2018,Raselli 2018,weak_or_probable,,probable: similar matrix size (263x154); not confirmed in the text
+Menon_etal_2024,Menon et al. 2024,Smith_etal_2025,Smith et al. 2025,stated,,stated in: Smith et al. 2025
+Gentry_etal_2019a,Gentry et al. 2019,Smith_etal_2025,Smith et al. 2025,stated,,stated in: Smith et al. 2025
+Menon_etal_2024,Menon et al. 2024,Menon_Joyce_2025,Menon & Joyce 2025,stated,,stated in: Menon & Joyce 2025
+Scavezzoni_Fischer_2018,Scavezzoni & Fischer 2018,Ullmann_Carr_2021,Ullmann & Carr 2021,stated,,stated in: Ullmann & Carr 2021
+Evers_et_Benson_2019a,Evers & Benson 2019,Chatterji_etal_2021,Chatterji et al. 2021,stated,,stated in: Chatterji et al. 2021
+Evers_etal_2019a,Evers et al. 2019,Zvonok_etal_2024,Zvonok et al. 2024,weak_or_probable,,according to Danilov et al. 2026 (text of Zvonok et al. 2024 not checked)
+Zvonok_etal_2024,Zvonok et al. 2024,Danilov_etal_2026,Danilov et al. 2026,stated,,stated in: Danilov et al. 2026
+Evers_etal_2019a,Evers et al. 2019,Joyce_Mauser_Evers_2021,"Joyce, Mäuser & Evers 2021",stated,,stated in: Joyce et al. 2021
+Evers_et_Benson_2019a,Evers & Benson 2019,GonzalezRuiz_etal_2020,González Ruiz et al. 2020,stated,,stated in: González Ruiz et al. 2020
+Peters_etal_2019,Peters et al. 2019,Gentry_etal_2025,Gentry et al. 2025,stated,,stated in: Gentry et al. 2025
+Ullmann_Carr_2021,Ullmann & Carr 2021,Soares_2022,Soares 2022 (MSc thesis),stated,,stated in: Soares 2022
+Evers_et_Benson_2019a,Evers & Benson 2019,OToole_2020,O'Toole 2020 (MSc thesis),stated,,stated in: O'Toole 2020
+Evers_etal_2019a,Evers et al. 2019,OToole_2020,O'Toole 2020 (MSc thesis),stated,,stated in: O'Toole 2020
+Evers_et_Benson_2019a,Evers & Benson 2019,Anquetin_Andre_2020,Anquetin & André 2020 (preprint),stated,,stated in: Anquetin & André 2020
