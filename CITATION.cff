@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this compilation, please cite it as below, together with the original studies."
+title: "Genealogy of turtle (Testudinata) phylogenetic matrices"
+type: dataset
+authors:
+  - family-names: Mateus
+    given-names: Octávio
+    affiliation: "NOVA School of Science and Technology (FCT NOVA) / GeoBioTec"
+version: "2026-12-10"
+date-released: 2026-12-10
+license: CC-BY-4.0
+url: "https://omateusFCT.github.io/turtle-matrix-genealogy/"
+repository-code: "https://github.com/omateusFCT/turtle-matrix-genealogy"
+keywords:
+  - Testudinata
+  - turtles
+  - phylogenetics
+  - character matrix
+  - morphology
